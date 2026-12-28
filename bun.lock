@@ -70,7 +70,7 @@
         "eslint-plugin-testing-library": "^7.16.3",
         "jsdom": "^31.3.0",
         "lefthook": "^2.3.3",
-        "nodemailer": "^10.6.7",
+        "nodemailer": "^11.2.0",
         "oxlint": "^1.98.0",
         "oxlint-tsgolint": "^7.1.2000",
         "pg": "^8.23.1",
@@ -1526,7 +1526,7 @@
 
     "node-releases": ["node-releases@2.0.59", "", {}, "sha512-5qr2okC4ItAI0hG5SaV0HoYMpnM/Y6+Oqr7AmPYy/2uEoGvS+GbSKLeRxSS1uAdu59yz0ouzcuXievSgg///WA=="],
 
-    "nodemailer": ["nodemailer@10.6.7", "", {}, "sha512-oM3qCUHeOdWD7Y88IymeI/zl33dbg585hKl49e1inGhb5Z9fSOGSdrXXTCkbw6389t6Dhwf369nyF1z2tGnvLQ=="],
+    "nodemailer": ["nodemailer@11.2.0", "", {}, "sha512-JZ4P/tTPelOob20ST41L/4VxkE8PST2lAgTSPsWds0mzy0tT/k3gT7tQiAYrhT72YHIY5wgx4qGGNM/pQgT6Tg=="],
 
     "npm-run-path": ["npm-run-path@6.0.0", "", { "dependencies": { "path-key": "^4.0.0", "unicorn-magic": "^0.3.0" } }, "sha512-9qny7Z9DsQU8Ou39ERsPU4OZQlSTP47ShQzuKZ6PRXpYLtIFgl/DEBYEXKlvcEa+9tHVcK8CF81Y2V72qaZhWA=="],
 
